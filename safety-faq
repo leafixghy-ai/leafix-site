@@ -10,6 +10,13 @@
 <meta property="og:description" content="Unmarried couples welcome. Aadhaar required. Self check-in. Full house rules and FAQ for guests at Leafix GHY, Kalapahar, Guwahati.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://leafix1994.in/safety-faq.html">
+<meta property="og:image" content="https://leafix1994.in/assets/og-leafix-ghy-home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Living room at Leafix GHY, a retro plant-filled stay in Guwahati">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://leafix1994.in/assets/og-leafix-ghy-home.jpg">
+<meta name="twitter:image:alt" content="Living room at Leafix GHY, a retro plant-filled stay in Guwahati">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -18,42 +25,66 @@
     {
       "@type": "Question",
       "name": "Are unmarried couples allowed at Leafix GHY?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Yes. Leafix welcomes unmarried couples. Both guests submit Aadhaar before check-in and that's the full requirement. No marriage certificate is asked for."}
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Leafix welcomes unmarried couples. Both guests submit Aadhaar before check-in and that's the full requirement. No marriage certificate is asked for."
+      }
     },
     {
       "@type": "Question",
       "name": "What ID is required to check in?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Aadhaar card for both guests. This is shared via WhatsApp before check-in. No hotel-style physical submission — just a photo of the ID."}
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aadhaar card for both guests. A photo of the ID is shared via WhatsApp before check-in, with nothing to hand over in person."
+      }
     },
     {
       "@type": "Question",
       "name": "How does check-in work?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Self check-in via door code. The code is sent to you before arrival. No host needs to be present. You can arrive at any time."}
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Self check-in via door code. The code is sent to you before arrival. No host needs to be present. You can arrive at any time."
+      }
     },
     {
       "@type": "Question",
       "name": "Is the apartment private?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Completely. It's a private 1BHK — no shared corridors with other guests, no host on the premises. You and your guest are the only people in the apartment."}
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Completely. It's a private 1BHK with no shared corridors with other guests and no host on the premises. You and your guest are the only people in the apartment."
+      }
     },
     {
       "@type": "Question",
       "name": "Are there quiet hours?",
-      "acceptedAnswer": {"@type": "Answer", "text": "It's a residential building, so loud music or noise after 10 PM is not appropriate. Normal conversation and TV volume are fine at any hour."}
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It's a residential building, so loud music or noise after 10 PM is not appropriate. Normal conversation and TV volume are fine at any hour."
+      }
     },
     {
       "@type": "Question",
       "name": "What's the cancellation policy?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Cancellation terms are shared at the time of booking confirmation. Generally: cancellations 48 hours before check-in receive a full refund. Later cancellations may be partial."}
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cancellation terms are shared at the time of booking confirmation. Generally: cancellations 48 hours before check-in receive a full refund. Later cancellations may be partial."
+      }
     },
     {
       "@type": "Question",
       "name": "Is smoking allowed?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Smoking is not allowed inside the apartment. The building exterior can be used."}
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only outside the apartment. The building exterior can be used."
+      }
     },
     {
       "@type": "Question",
       "name": "Are pets allowed?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Not currently. Please get in touch before booking if you're travelling with a pet — exceptions may be possible depending on the situation."}
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pets aren't allowed at the moment. Please get in touch before booking if you're travelling with a pet, as exceptions may be possible depending on the situation."
+      }
     }
   ]
 }
@@ -135,7 +166,7 @@
   <div class="wrap">
     <p class="breadcrumb"><a href="/">Leafix GHY</a> / Safety &amp; FAQ</p>
     <h1>House rules, check-in,<br>and common questions.</h1>
-    <p class="hero-sub">Everything you need to know before you arrive — verification, privacy, rules, and what to do in an emergency.</p>
+    <p class="hero-sub">Everything you need to know before you arrive: verification, privacy, rules, and what to do in an emergency.</p>
   </div>
 </header>
 
@@ -143,7 +174,7 @@
   <div class="wrap">
     <span class="eyebrow">Before you arrive</span>
     <h2 class="funnel-headline">Unmarried couples are welcome. Here's the full process.</h2>
-    <p class="funnel-body">Leafix does not ask for a marriage certificate. The only ID requirement is Aadhaar — one per guest. That's it. The check-in is handled by a door code, there's no reception desk, and no one is present in the apartment during your stay.</p>
+    <p class="funnel-body">Leafix does not ask for a marriage certificate. The only ID requirement is Aadhaar, one per guest. That's it. Check-in is handled with a door code, there is no reception desk, and no one is present in the apartment during your stay.</p>
 
     <div class="checkin-steps">
       <div class="checkin-step">
@@ -157,7 +188,7 @@
         <div class="step-num">2</div>
         <div class="step-body">
           <h3>Send Aadhaar photos</h3>
-          <p>Both guests share a photo of their Aadhaar card via WhatsApp. This is the only ID required — no other documents needed.</p>
+          <p>Both guests share a photo of their Aadhaar card via WhatsApp. This is the only ID required, and no other documents are needed.</p>
         </div>
       </div>
       <div class="checkin-step">
@@ -171,7 +202,7 @@
         <div class="step-num">4</div>
         <div class="step-body">
           <h3>Arrive at any time</h3>
-          <p>No host meeting required. Enter with your door code, the apartment is ready. Check-out works the same — lock up and leave.</p>
+          <p>No host meeting is required. Enter with your door code and the apartment is ready. Check-out works the same way: lock up and leave.</p>
         </div>
       </div>
     </div>
@@ -197,11 +228,11 @@
       </div>
       <div class="rule-card">
         <p class="rule-label">Pets</p>
-        <p>Not allowed by default. Contact us before booking if you're travelling with a pet.</p>
+        <p>Pets aren't allowed by default. Contact us before booking if you're travelling with a pet.</p>
       </div>
       <div class="rule-card">
         <p class="rule-label">Plants</p>
-        <p>They're part of what makes the apartment — please don't rearrange or remove them.</p>
+        <p>They're part of what makes the apartment, so please don't rearrange or remove them.</p>
       </div>
       <div class="rule-card">
         <p class="rule-label">Check-out</p>
@@ -231,7 +262,7 @@
       </div>
       <div class="faq-item">
         <p class="faq-q">What ID is required to check in?</p>
-        <p class="faq-a">Aadhaar card for both guests. Shared via WhatsApp before check-in. No hotel-style physical submission — just a photo of the ID.</p>
+        <p class="faq-a">Aadhaar card for both guests. A photo of the ID is shared via WhatsApp before check-in, with nothing to hand over in person.</p>
       </div>
       <div class="faq-item">
         <p class="faq-q">How does check-in work?</p>
@@ -239,7 +270,7 @@
       </div>
       <div class="faq-item">
         <p class="faq-q">Is the apartment private?</p>
-        <p class="faq-a">Completely. It's a private 1BHK — no shared corridors with other guests, no host on the premises. You and your guest are the only people in the apartment.</p>
+        <p class="faq-a">Completely. It's a private 1BHK with no shared corridors with other guests and no host on the premises. You and your guest are the only people in the apartment.</p>
       </div>
       <div class="faq-item">
         <p class="faq-q">Are there quiet hours?</p>
@@ -251,11 +282,11 @@
       </div>
       <div class="faq-item">
         <p class="faq-q">Is smoking allowed?</p>
-        <p class="faq-a">Not inside the apartment. The building exterior can be used.</p>
+        <p class="faq-a">Only outside the apartment. The building exterior can be used.</p>
       </div>
       <div class="faq-item">
         <p class="faq-q">Are pets allowed?</p>
-        <p class="faq-a">Not currently. Please get in touch before booking if you're travelling with a pet — exceptions may be possible depending on the situation.</p>
+        <p class="faq-a">Pets aren't allowed at the moment. Please get in touch before booking if you're travelling with a pet, as exceptions may be possible depending on the situation.</p>
       </div>
     </div>
   </div>
@@ -265,7 +296,7 @@
   <div class="cta-media-overlay">
     <span class="eyebrow">Stay at Leafix GHY</span>
     <h2>Private, quiet, and entirely yours.</h2>
-    <p>Kalapahar, Guwahati. Self check-in. Aadhaar required.</p>
+    <p>Kalapahar, Guwahati, with self check-in. Aadhaar is required for every guest.</p>
     <div class="avail-picker" id="picker-cta"></div>
   </div>
 </section>
